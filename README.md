@@ -27,6 +27,8 @@ Parliament [records royal assent](https://www.parl.ca/legisinfo/en/bill/45-1/c-2
 | [Evidence plan](docs/03-evidence-plan.md) | Which claims have public support, and which require primary records? |
 | [Procedure and relief](docs/04-procedure-and-remedies.md) | Which provision, instrument or action should a court address? |
 
-[Download the revised editable counsel draft](exports/Charter8_Bill_C-22_Review_2026-12-17.docx). The Markdown files control. [The earlier 27-page compilation](exports/Charter8_Counsel_Working_Draft_2026-12-17.docx) is archived and predates these corrections.
+[Read the 28-page review as a PDF](exports/Charter8_Bill_C-22_Review_2026-12-17.pdf) · [Download the editable Word draft](exports/Charter8_Bill_C-22_Review_2026-12-17.docx)
+
+The six Markdown modules control. [The earlier 27-page compilation](exports/Charter8_Counsel_Working_Draft_2026-12-17.docx) is archived and predates these corrections.
 
 This review builds on [PR #1 at 3254304](https://github.com/Bropdrop/Charter8/tree/32543041ffd84041b348a388dce3d3d7cc824df5). Its [original review brief](ASTRA_REVIEW.md) is preserved as written. The [correction log](CORRECTIONS.md) identifies the source checks and outstanding work. No review by another model, counsel or independent expert is claimed.
