@@ -22,7 +22,7 @@ Sources include the [Federal Courts Act](https://laws-lois.justice.gc.ca/eng/act
 
 ### Other proceedings
 
-A challenge to an Act of Parliament can also arise in a criminal trial or in proceedings before a provincial superior court. The law under attack is federal. Local notice and practice rules depend on the court actually seized of the case. Once that court is known, check the legislation governing constitutional questions, criminal or civil application rules, Crown-party exceptions, applicable attorneys general, filing and service triggers, and any case-management directions. A stand-alone request to exclude evidence may have different notice requirements from an attack on the law itself. No province-specific filing assumption supports the merits argument.
+A challenge to an Act of Parliament can also arise in a criminal trial or in proceedings before a provincial superior court. The law under attack is federal. Local notice and practice rules depend on the court hearing the case. Once that court is known, check the legislation governing constitutional questions, criminal or civil application rules, Crown-party exceptions, applicable attorneys general, filing and service triggers, and any case-management directions. A stand-alone request to exclude evidence may have different notice requirements from an attack on the law itself. No province-specific filing assumption supports the merits argument.
 
 ## 3. Draft the narrowest effective relief
 
