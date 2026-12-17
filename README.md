@@ -1,41 +1,34 @@
-# Charter8
+# Charter8 | A Canadian Charter challenge to Bill C-22
 
-## An AI-generated constitutional challenge, open to public review
+**AI-generated research for voluntary public review · 17 December 2026**
 
-Charter8 develops a Canadian Charter section 8 challenge and an alternative section 1 analysis concerning the *Lawful Access Act, 2026*. It is an **AI-generated working argument**, shared for voluntary scrutiny by legal counsel, researchers, technologists, and citizens. Readers are invited to check its sources, strengthen its reasoning, identify errors, and present counterarguments.
+[Public overview and X invitation](PUBLIC_REVIEW.md) · [Section 8 argument](docs/01a-section8-reasonableness.md) · [Section 1 alternative](docs/02-minimal-impairment.md) · [Corrections and sources](CORRECTIONS.md)
 
-The purpose is to make a substantial constitutional argument available for public examination. The research addresses subscriber-information production, confirmation of service, compelled metadata retention, and technical capability obligations separately. Counsel may adapt supported arguments after settling the legislation and the relevant record.
+## The argument
 
-**Research date: 17 December 2026.** This is legal information and a working research file. It is not a retainer, filed pleading, notice of constitutional question, or prediction of the result. No actual claimant, search record, or operative retention instrument has been supplied.
+A limited disclosure can expose an entire relationship. The clearest case to test is a non-urgent demand that identifies a private connection before anyone independent reviews it. A provider can challenge a demand, yet may know little about the sensitive link the answer completes. The Crown’s strongest reply is that a binary answer can simply route a later order, with less intrusion than a wider search.
 
-## Current working material
+The other three questions turn on different facts. Can a judge authorize a sensitive identity match on reasonable suspicion? Does requiring a provider to keep otherwise-deleted records amount to a seizure before police see them? Does a particular technical requirement itself expose private information? The draft addresses the safeguards, the strongest objections and what evidence would change each answer.
 
-Start with [PUBLIC_REVIEW.md](https://github.com/Bropdrop/Charter8/blob/research/c22-charter-review-2026-12-17/PUBLIC_REVIEW.md) for the public invitation and review questions. The [Astra 6.3 review brief](https://github.com/Bropdrop/Charter8/blob/research/c22-charter-review-2026-12-17/ASTRA_REVIEW.md) sets out the next independent AI review; that review is planned and has not been represented as completed.
+## What is settled
 
-The substantive research is preserved on [`research/c22-charter-review-2026-12-17`](https://github.com/Bropdrop/Charter8/tree/research/c22-charter-review-2026-12-17) and in [draft PR #1](https://github.com/Bropdrop/Charter8/pull/1). It has not been merged into `main`.
+Parliament [records royal assent](https://www.parl.ca/legisinfo/en/bill/45-1/c-22) to the federal *Lawful Access Act, 2026*, S.C. 2026, c. 34, on **16 December 2026**. The record supports **14 June 2027** for the new Part 1 investigative powers. No Part 2 start order or operational retention rule has been verified here.
 
-| File | Purpose |
+**The complete assented English and French chapter remains outstanding.** All C-22 wording and timing analysis uses the bilingual House bill and the final parliamentary exchanges. The project has no claimant or sworn record. No filing, legal advice, professional approval or constitutional outcome is represented.
+
+## Counsel reading order
+
+| Research module | Main question |
 | --- | --- |
-| [00-legislative-status.md](https://github.com/Bropdrop/Charter8/blob/research/c22-charter-review-2026-12-17/docs/00-legislative-status.md) | Enactment and commencement sources; provisional provision map; safeguards and final-text limitations |
-| [01-privacy-interest.md](https://github.com/Bropdrop/Charter8/blob/research/c22-charter-review-2026-12-17/docs/01-privacy-interest.md) | Reasonable expectation of privacy, third-party custody, identifiers, and the proposed retention-as-seizure argument |
-| [01a-section8-reasonableness.md](https://github.com/Bropdrop/Charter8/blob/research/c22-charter-review-2026-12-17/docs/01a-section8-reasonableness.md) | Separate arguments about each power's constitutional reasonableness, authorization, and accountability |
-| [02-minimal-impairment.md](https://github.com/Bropdrop/Charter8/blob/research/c22-charter-review-2026-12-17/docs/02-minimal-impairment.md) | Section 1 framework, available comparators, narrower legislative options, and final proportionality |
-| [03-evidence-plan.md](https://github.com/Bropdrop/Charter8/blob/research/c22-charter-review-2026-12-17/docs/03-evidence-plan.md) | Published evidence, adverse material, operational data requirements, and witness questions |
-| [04-procedure-and-remedies.md](https://github.com/Bropdrop/Charter8/blob/research/c22-charter-review-2026-12-17/docs/04-procedure-and-remedies.md) | Standing, forum, Nova Scotia notice requirements, exclusion, and constitutional remedies |
-| [Charter8_Counsel_Working_Draft_2026-12-17.docx](https://github.com/Bropdrop/Charter8/blob/research/c22-charter-review-2026-12-17/exports/Charter8_Counsel_Working_Draft_2026-12-17.docx) | Editable compilation of the six research modules |
+| [Legislative record](docs/00-legislative-status.md) | What did Parliament accept, and when would each power operate? |
+| [Privacy interest](docs/01-privacy-interest.md) | What could the state learn or control? |
+| [Section 8](docs/01a-section8-reasonableness.md) | Could an intrusion still be unreasonable with every safeguard observed? |
+| [Section 1](docs/02-minimal-impairment.md) | What would be lost under narrower options, and are the remaining harms justified? |
+| [Evidence plan](docs/03-evidence-plan.md) | Which claims have public support, and which require primary records? |
+| [Procedure and relief](docs/04-procedure-and-remedies.md) | Which provision, instrument or action should a court address? |
 
-## Verified status and limits
+[Read the 28-page review as a PDF](exports/Charter8_Bill_C-22_Review_2026-12-17.pdf) · [Download the editable Word draft](exports/Charter8_Bill_C-22_Review_2026-12-17.docx)
 
-[LEGISinfo](https://www.parl.ca/legisinfo/en/bill/45-1/c-22) records royal assent on **16 December 2026**, **S.C. 2026, c. 34**. [Justice's implementation backgrounder](https://www.justice.gc.ca/eng/csj-sjc/pl/c22/index.html) identifies **14 June 2027** for Part 1 commencement. Those confirmations do not replace the final enactment.
+The six Markdown modules control. [The earlier 27-page compilation](exports/Charter8_Counsel_Working_Draft_2026-12-17.docx) is archived and predates these corrections.
 
-**The full royal-assent text was not retrieved in this review.** The parliamentary text link returned the June 18 House version; the analysis also considers December parliamentary messages. No Part 2 commencement order or final retention regulation was verified. The research must not be described as a certified consolidation or proof of an existing population-wide retention duty.
-
-Before settling a notice or pleading, obtain both official language versions of chapter 34, reconcile accepted amendments, confirm commencement provision by provision, and identify the actual instrument and facts challenged.
-
-## Research approach
-
-The files distinguish a judgment's holding from an analogy or proposed extension. They preserve material adverse points, including *Bykovets*, para. 85, which expressly refers to a suspicion-standard production order, and the problem of data deleted before an investigation can begin. Preservation cannot recreate that data.
-
-The evidence plan includes primary studies and the NSICOP lawful-access report, with review limits stated. No investigation-level dataset, sworn affidavit, expert finding, or completed operational comparison is claimed. Published government explanations are neither a complete Crown litigation record nor proof that no supporting evidence exists.
-
-The canonical material is the Markdown research under `docs/`; the Word file is an editable reading copy of that material. The repository contains no personal subscriber records or confidential investigation evidence.
+This review builds on [PR #1 at 3254304](https://github.com/Bropdrop/Charter8/tree/32543041ffd84041b348a388dce3d3d7cc824df5). Its [original review brief](ASTRA_REVIEW.md) is preserved as written. The [correction log](CORRECTIONS.md) identifies the source checks and outstanding work. No review by another model, counsel or independent expert is claimed.

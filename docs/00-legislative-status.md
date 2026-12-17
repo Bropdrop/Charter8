@@ -1,69 +1,53 @@
-# Legislative status and scope of the challenge
+# What passed, and when can it be used?
 
-Research date: 17 December 2026. Working legal information for counsel to settle. The statutory wording and any commencement instruments must be checked again before a pleading or notice is issued.
+**17 December 2026 · Legislative record for the review of PR #1**
 
-## 1. What is verified
+**Assent confirmed. Complete chapter still outstanding.** Both [English LEGISinfo](https://www.parl.ca/legisinfo/en/bill/45-1/c-22) and [French LEGISinfo](https://www.parl.ca/legisinfo/fr/projet-de-loi/45-1/c-22) identify the *Lawful Access Act, 2026* / *Loi de 2026 sur l’accès légal*, S.C. 2026, c. 34, assented to on **16 December 2026**. See also the [Senate announcement](https://sencanada.ca/en/content/sen/chamber/451/debates/116db_2026-12-16-e?language=e) under “Royal Assent”. The date of assent alone does not allow police to use the new powers.
 
-Parliament records royal assent to the *Lawful Access Act, 2026* on 16 December 2026 and identifies the enactment as **S.C. 2026, c. 34**. The Senate's royal-assent announcement independently lists Bill C-22 as chapter 34. These are primary confirmations of enactment, rather than a forecast about passage. See [LEGISinfo](https://www.parl.ca/legisinfo/en/bill/45-1/c-22) and the [Senate's 16 December proceedings](https://sencanada.ca/en/content/sen/chamber/451/debates/116db_2026-12-16-e?language=e).
+## What was actually available
 
-The [Department of Justice's updated Part 1 backgrounder](https://www.justice.gc.ca/eng/csj-sjc/pl/c22/index.html) states that the amendments will commence on **14 June 2027**. [Public Safety's implementation page](https://www.canada.ca/en/services/policing/police/crime-and-crime-prevention/lawful-access.html) describes Part 1, except section 39, as commencing on the 180th day after assent, and Part 2 on a date fixed by the Governor in Council. The distinction between enactment and commencement is material: assent does not establish that the new investigative powers are already available.
+The [parliamentary publication record](https://www.parl.ca/legisinfo/en/bill/45-1/c-22/json) returned three entries in `Publications`. It ended at publication **14202841**, type **80703** (as passed by the House). Both language links led to 18 June. The [English](https://www.parl.ca/DocumentViewer/en/45-1/bill/C-22/royal-assent) and [French](https://www.parl.ca/DocumentViewer/fr/45-1/projet-loi/C-22/sanction-royal) assent viewers and anticipated fourth-version PDF/XML paths returned 404. Justice's [English](https://laws-lois.justice.gc.ca/eng/AnnualStatutes/2026_34/FullText.html) and [French](https://laws-lois.justice.gc.ca/fra/LoisAnnuelles/2026_34/TexteComplet.html) annual-statute routes returned a security check. Its [XML snapshot](https://github.com/justicecanada/laws-lois-xml/tree/37bd482b1bbcff2da542853f6b14c7cf5b6f836f/annual-statutes-lois-annuelles) predates assent. These are retrieval results. They cannot establish that no signed text exists.
 
-The official assented full text was **not retrieved in this review**. Parliament's text link returned the [House third-reading version dated 18 June 2026](https://www.parl.ca/DocumentViewer/en/45-1/bill/C-22/third-reading). Attempts to open the royal-assent viewer and the Justice annual-statute entry did not return readable statutory text. This is a retrieval limitation, not a finding that the final statute is unpublished. No Part 2 commencement order or final retention regulation was verified.
+**Working text throughout this review** means the [June English](https://www.parl.ca/DocumentViewer/en/45-1/bill/C-22/third-reading) and [June French](https://www.parl.ca/DocumentViewer/fr/45-1/projet-loi/C-22/troisieme-lecture) texts read with the final exchanges below. All C-22 locators, forms and resulting commencement conclusions remain subject to comparison with both official versions of chapter 34. Existing statutes cited below are separate sources. Do not quote this reconstruction as the enacted text.
 
-## 2. How the legislative materials are used
+## Commencement by outer provision
 
-The June House text and December parliamentary messages permit a provisional comparison. They must not be presented as a certified consolidation of the assented enactment.
+The June English and French timing clauses agree. None of the recorded December amendments changes them. [Public Safety, “Lawful access in Canada”](https://www.canada.ca/en/services/policing/police/crime-and-crime-prevention/lawful-access.html) independently confirms the 180-day rule, the s. 39 exception and the Part 2 trigger. The [Interpretation Act, ss. 5(3)–(4), 6–7](https://github.com/justicecanada/laws-lois-xml/blob/37bd482b1bbcff2da542853f6b14c7cf5b6f836f/eng/acts/I-21.xml) supplies the defaults. A commencement provision can operate on assent while the provisions it governs wait.
 
-| Material | What it establishes | Limit |
+| Outer sections | Best reading on the record above | Consequence |
 | --- | --- | --- |
-| LEGISinfo and royal-assent announcement | Enactment date and chapter | Do not supply every final operative word |
-| June House third-reading text | A primary version of the proposed provisions | Predates accepted Senate changes |
-| December 14 Senate proceedings | Commons response, accepted changes, and non-insistence | Legislative history rather than assented statute |
-| Departmental backgrounders | Government's description and commencement position | Do not override statutory wording |
-| April Charter Statement | Minister's published Charter considerations | Not the court's conclusion or a complete litigation record |
-| Privacy Commissioner submissions | Identified risks and proposed safeguards | Recommendations, not findings of invalidity |
+| 1, 39, 40, 47, 48 | 16 Dec 2026 under the defaults | Title, coordination, timing machinery and review provision. The review itself waits for the third year after **all** provisions are in force. |
+| 2–16, 18–27 | 14 Jun 2027 under s. 40 | Code changes and forms, including ss. 4–6 (definition, demand and order), 7 (foreign request), 8–13 (secrecy, procedure and enforcement), 14 (exigency), 23–27 (forms). |
+| 17 | Displaced by s. 39(2), as explained below | Do not count a new commencement for the computer-data exception. |
+| 28–29 | 14 Jun 2027 | Foreign publishers amendment and inbound enforcement under the *Mutual Legal Assistance in Criminal Matters Act*. |
+| 30–36 | 14 Jun 2027 | CSIS provisions, procedure and forms, distinct from the Code. |
+| 37–38 | 14 Jun 2027 | Controlled drugs and cannabis amendments. |
+| 41 and schedule, 42–46 | Day fixed by Governor in Council under s. 47. **No date verified.** | The *Supporting Authorized Access to Information Act* (SAAIA) and the linked *Intelligence Commissioner Act* changes. A particular obligation also needs its own legal basis and effective date. |
 
-The [14 December proceedings](https://sencanada.ca/en/content/sen/chamber/451/debates/114db_2026-12-14-e?language=e), under “Lawful Access Bill, 2026,” reproduce the Commons message. It rejects an obligation-by-obligation approach to regulatory necessity and proportionality, while accepting a requirement that a ministerial order as a whole be necessary and proportional. The message gives reasons for rejecting amendments; the draft should not say Parliament supplied no explanation. Whether that explanation justifies an established Charter infringement is a different question.
+**Arithmetic and coordination.** Counting 17–31 December as days 1–15 gives 15 + 31 + 28 + 31 + 30 + 31 + 14 = 180. [C-16, S.C. 2026, c. 19, ss. 43 and 205(1)–(4)](https://www.parl.ca/DocumentViewer/en/45-1/bill/C-16/royal-assent) ([French](https://www.parl.ca/DocumentViewer/fr/45-1/projet-loi/C-16/sanction-royal)) received assent on 18 June. Its s. 43 falls under the 30-day default, **18 July 2026**. It inserted Code s. 489.1(4), excluding computer data other than virtual currency or other digital assets from that return/report section. The [Code consolidation, s. 489.1(4)](https://laws-lois.justice.gc.ca/eng/acts/C-46/section-489.1.html) already contains the exception. On the wording of C-22 s. 39(1)–(4), C-16 wins the sequence and s. 17 is repealed. For an emergency seizure check whether the actual item is computer data within s. 342.1(2) and what other reporting duties apply.
 
-Accepted amendments described there also address the subscriber-order forms, technical advisory consultation, disclosure decisions, and the systemic-vulnerability definition. Counsel must reconcile these changes before alleging that any such protection is absent. Legislative rejection of a proposed safeguard is relevant context, not proof of unconstitutional purpose or a substitute for analysing the safeguards actually enacted.
+**Limits of the instrument check.** The [16 December Gazette Part II](https://gazette.gc.ca/rp-pr/p2/2026/2026-12-16/html/index-eng.html) index contained no identified C-22 commencement entry. The [orders database](https://orders-in-council.canada.ca/) returned no usable dated result list on this check and describes normal publication on the third working day after approval. Neither check excludes an order. Section 7 of the *Interpretation Act* allows limited preparatory action. Obtain the actual PC/SI number, operative date and text, schedule designation, regulation and any provider order, variation, exemption or revocation. The June core-provider schedule contains a heading without classes. Even commencement would not tell us what a particular provider must keep.
 
-## 3. Provisional provision map
+## Bilingual amendment concordance
 
-The following section numbers are working locators from the reviewed legislative materials. Confirm each against chapter 34.
+Use the numbered changes in the [Commons Journals 178, 3 December, Messages from the Senate](https://www.ourcommons.ca/DocumentViewer/en/45-1/house/sitting-178/journals) ([FR](https://www.ourcommons.ca/DocumentViewer/fr/45-1/chambre/seance-178/journaux)). The [Commons Journals 182, 9 December](https://www.ourcommons.ca/DocumentViewer/en/45-1/house/sitting-182/journals) record adoption on division. The [Senate Journals 114, 14 December](https://sencanada.ca/en/content/sen/chamber/451/journals/114jr_2026-12-14-e) ([FR](https://sencanada.ca/fr/content/sen/chamber/451/journals/114jr_2026-12-14-f)) reproduce the reply and record agreement to the substitute and non-insistence on the rest. Match by amendment and provision, as line numbers differ by language. Page numbers below refer to the printed [bilingual House bill](https://www.parl.ca/Content/Bills/451/Government/C-22/C-22_3/C-22_3.PDF).
 
-| Power | Working locator | Question to settle |
+| Amendment and June location | Disposition | Consequence for the challenge |
 | --- | --- | --- |
-| Carrier confirmation | Criminal Code s. 487.0121; parallel CSIS provision | Exact scope, threshold, secrecy, voluntary-request qualification, review |
-| Subscriber production | Criminal Code s. 487.0142 and definition in s. 487.011 | Fields, recipients, judicial discretion, required connection to investigation |
-| Foreign-provider request | Criminal Code s. 487.0181 | Authorization, recipient scope, conditions and foreign execution |
-| Core-provider retention/capability rules | SAAIA s. 5 | Delegated scope, mandatory safeguards, categories and durations |
-| Individual-provider ministerial orders | SAAIA ss. 7–9 | Operative test, duration, technical consultation and Commissioner review |
-| Commencement | Outer Act ss. 40 and 47 in the House version | Final clauses, coordinating amendments, applicable commencement orders |
+| 1–2, outer ss. 24–25, pp. 19, 21 | Accepted | Forms 5.004 and 5.0052 specify the requested subscriber information (“préciser les renseignements relatifs à l’abonné”). The application also links it to specified information. The June “all” instruction is unsafe to rely on. Section 487.0142(1) independently controls scope. |
+| 3, proposed s. 38.1, p. 35 | Rejected | No new outcomes and demographic reporting requirement from this amendment. The House cited gaps in available data and other initiatives. Distinguish SAAIA s. 49 reporting and outer s. 48 review. |
+| 4(a)(i)–(ii), outer s. 41, SAAIA s. 2(1), p. 37 | (i) accepted, (ii) rejected | Credible risk of unauthorized access **or alteration** (“accéder … ou la modifier”). The reference to recognized international technical standards drops out. The exception for risk relating only to information related to persons covered by access authority remains. The proposed circumvention clarification did not carry. |
+| 4(b)(i), s. 5(2)(b), p. 39 | Accepted | Deletes “installation” / “l’installation”. Use, operation, management, assessment, testing and maintenance remain. Check the separate development and implementation language in (a). |
+| 4(b)(ii)–(vi), s. 5(3), p. 39 | Rejected | The government defended considering interdependent obligations together. The enumerated regulation factors remain. An express every-obligation necessity test was declined. The category **and all elements** test in s. 5(4.1) survives independently. |
+| 4(b)(vii), s. 5(3.1), p. 39 | Accepted | Minister **may** consult the advisory committee before recommending a regulation. |
+| 4(c), s. 7(1.1)–(1.3), p. 41 | Accepted | Before ordering, decide whether disclosure of contents and the provider’s status is appropriate. Weigh public interest against confidentiality with relevant factors. Include disclosure terms if appropriate. |
+| 4(d)(i), s. 7(3), p. 42 | Commons substitute accepted | Minister must be satisfied the **order** is “necessary and proportional in the circumstances” / “nécessaire dans les circonstances et adapté à celles-ci”, considering the listed factors. |
+| 4(d)(ii)–(v), p. 42 | Rejected | No express obligation-by-obligation finding. A need for one feature may still be challenged on the record supporting the whole package. |
+| 4(d)(vi), s. 8.1, p. 42 | Accepted | Consultation before an order is discretionary on the Minister’s initiative and mandatory at the provider’s request. If an order follows consultation, the material supplied to the Minister goes to the Commissioner. |
+| 4(e)(i)–(ii), ss. 14(d.1), 15(2.1), p. 45 | Accepted | Consultation information enters the confidentiality regime. The public-interest balance applies again to authorization requests. Preserve s. 15(2)’s mandatory channel for relevant regulatory disclosure. |
 
-Here, “SAAIA” means the *Supporting Authorized Access to Information Act* enacted within Part 2, rather than the outer amending Act. An outer section and an internal SAAIA section must not be conflated in a notice.
+The [14 December debate](https://sencanada.ca/en/content/sen/chamber/451/debates/114db_2026-12-14-e?language=e) explains the policy choices. The government's position that necessity and proportionality already inform regulation-making should be heard alongside the narrower express language in s. 5(3). Its [April Charter Statement](https://www.justice.gc.ca/eng/csj-sjc/pl/charter-charte/c22_2.html) predates these changes. The [Privacy Commissioner’s November proposals](https://www.priv.gc.ca/en/opc-actions-and-decisions/advice-to-parliament/2026/parl_261102/) and [May issue sheets](https://www.priv.gc.ca/en/privacy-and-transparency-at-the-opc/proactive-disclosure/opc-parl-bp/secu_20260526/is_secu_20260526/) supply objections to test against the later language. Neither advocacy nor departmental assurance resolves validity.
 
-Four safeguards in the June text particularly require an answer: the retention ceiling is six months, not a mandatory duration for every field; section 5(4.1) requires a finding that a retained category and every element are essential; section 5(4) excludes specified kinds of revealing information; and section 5(6) does not confer personal-information access authority. The decryption qualification also depends on both provider-supplied encryption and the provider having the information necessary to decrypt. These propositions remain subject to final-text reconciliation.
+## Before relying on this text
 
-## 4. Keep the four constitutional questions separate
-
-**Subscriber production.** The proposed issue is the combined effect of information breadth, recipient class, grounds, investigative connection and safeguards. A judge's involvement is a material protection. The challenge must explain why the particular legal authorization is nevertheless unreasonable, or unjustified after an infringement is established.
-
-**Confirmation.** First establish the informational interest in the actual confirmation sought. A routing fact already public and a response revealing a previously private relationship can present different circumstances. A proposed prior-authorization model needs a lawful basis and evidence about its feasibility.
-
-**Retention.** Identify what the legal duty changes: recording new events, preventing deletion of existing records, duration, population, linkage, or access. Provider-held retention does not necessarily create one central state database. The six-month ceiling does not prove that every subscriber's location is already being retained for six months.
-
-**Capability.** Distinguish engineering obligations from the subsequent authority to obtain information. The applicant must identify the privacy interference caused by the particular capability obligation, its reach beyond a target, and why existing safeguards do not address it. Provider-held-key decryption, a newly created extraction facility, and alteration of an end-to-end system are different factual cases.
-
-These distinctions are the analytical structure of this working file. They do not establish an infringement without a sufficient factual and statutory foundation.
-
-## 5. The Charter Statement and Privacy Commissioner
-
-The [Charter Statement tabled 24 April 2026](https://www.justice.gc.ca/eng/csj-sjc/pl/charter-charte/c22_2.html) discusses subscriber production and confirmation, and several Part 2 issues. It does not set out a dedicated analysis of population-level metadata retention as a seizure. That omission identifies a question to examine; it does not prove that the government has no supporting evidence or has already failed its section 1 burden in a proceeding.
-
-The [Privacy Commissioner's November 2 Senate statement](https://www.priv.gc.ca/en/opc-actions-and-decisions/advice-to-parliament/2026/parl_261102/) recognizes improvements while recommending tighter subscriber-information boundaries, enhanced protection for sensitive relationships, necessity and proportionality, and technical scrutiny. The [May issue sheets](https://www.priv.gc.ca/en/privacy-and-transparency-at-the-opc/proactive-disclosure/opc-parl-bp/secu_20260526/is_secu_20260526/) discuss retention as a possible seizure and expressly distinguish the holdings of *Spencer* and *Bykovets* from the unresolved sufficiency of the new subscriber-order threshold. The May document describes an earlier bill version. Later amendments must be accounted for before carrying its criticisms forward.
-
-## 6. Settlement requirements
-
-Before a notice or pleading is finalized, counsel should obtain the assented English and French texts, reconcile the December amendments and forms, identify commencement for each challenged provision, and identify any actual regulation or order. The pleaded relief should name the precise operative language attacked and the alleged deficiency that survives the statute's existing safeguards.
-
-For a challenge to enabling provisions before regulations, explain why the constitutional defect resides in the delegation itself, rather than only in a possible unlawful exercise. The possibility of a lawful narrower implementation is an issue to address. Neither *Hunter*'s statutory challenge nor *Bedford*'s section 7 analysis dispenses with standing, a suitable record, or correct characterization of the law under attack.
+Compare both versions of the chapter against the [June PDF](https://www.parl.ca/Content/Bills/451/Government/C-22/C-22_3/C-22_3.PDF) (SHA-256 `b078283c294685207d5836c9cba4ccc95e70f3317222bd57361c9d7bac0f79d3`) and each disposition above. Record official URLs, date and hashes. Check also the unamended cross-references, schedule, commencement clauses and forms. The [argument](01a-section8-reasonableness.md) uses the working text pending that check. The [correction log](../CORRECTIONS.md) records what would change the conclusions.

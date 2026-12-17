@@ -1,47 +1,35 @@
-# Evidence plan: privacy impact, investigative necessity, and narrower measures
+# Evidence plan | Testing privacy cost and investigative benefit
 
-**Status: counsel working document, 17 December 2026.** This plan identifies published evidence already located and the additional evidence needed for a section 8 and section 1 challenge. No investigation-level data, provider records, affidavits or expert opinions have been collected for this project. The tables below are collection schemas, not experimental results. No external requests have been sent.
+**17 December 2026.** This project has no claimant, demand, provider dataset, classified record, sworn evidence or independent expert opinion. No requests for private records have been sent. The [legislative check](00-legislative-status.md) and publications below are the starting material. Every proposed comparison is unperformed.
 
-## 1. Questions the record must answer
+## 1. What can be established now?
 
-The central comparison is between the actual interference authorized by the legislation and the additional investigative benefit attributable to that interference. Establish the ordinary commercial baseline, the change required by each obligation, and which narrower measures would substantially achieve the relevant objective. Avoid treating either sensitive metadata or operational difficulty as sufficient, by itself, to decide constitutionality.
-
-Keep four interventions separate throughout the evidence:
-
-| Intervention | Fact to establish | Essential comparator |
+| Status | Material | What still needs proof |
 | --- | --- | --- |
-| Creation | Does the obligation require generating a record that otherwise would not exist? | Existing network events and ordinary logging |
-| Retention | Does it extend the life of an existing record, and for how long? | Actual deletion schedules and targeted preservation |
-| Access | What can authorities obtain, query, combine or disclose? | Particularized production and provider-side filtering |
-| Capability | What engineering change enables compliance? | Existing functionality and a narrower technical solution |
+| Confirmed public record | Assent and chapter, the bilingual House bill, Senate changes and final votes, Public Safety’s timing description, C-16’s assented text | Recheck every locator, form and deadline against both versions of chapter 34. Obtain operative instruments and their dates. |
+| Published observations | Examples of inference from telephone and mobility records, agency reports of missed information, European policy estimates | Transferability to the specific Canadian field, provider, population, authority and period. |
+| Proposed legal inferences | A confirmation can resolve anonymity. Compulsory retention can impose state control. Certain technical processes could interfere with private information. | Establish each premise for the claimant. State what the result would be without the challenged power. |
+| Unknown operational facts | Scope, prevalence, effectiveness, errors and actual safeguards in use | Evidence from providers, decision-makers, rights-holders, investigators and independent experts, including adverse examples. |
 
-A provider-held collection is not necessarily a central government database. A six-month statutory ceiling is not proof that every permitted field will be retained for six months. Location updates, communication records, billing information and account identifiers need separate definitions and evidence. Counsel must reconcile this plan with the assented text and any operative regulations or orders.
+For each service, separate **creation** of an event record, **retention** beyond business need, **capability** to extract it, and **access** or onward disclosure. Record the legal and technical trigger for each. A service can add capability without creating data, or retain data without anyone requesting it.
 
-## 2. Published evidence already located
+## 2. Evidence on both sides
 
-### Telephone metadata: Mayer, Mutchler and Mitchell (2016)
+### How much can metadata reveal?
 
-[Evaluating the privacy properties of telephone metadata](https://pmc.ncbi.nlm.nih.gov/articles/PMC4878528/), *PNAS* 113:5536–5541, studies logs volunteered by 823 participants, comprising 251,788 calls and 1,234,231 text messages. The researchers demonstrate sensitive inferences from communication metadata and explain the implications of interconnected calling patterns. Their Android recruitment and supplementary Facebook information introduced selection and measurement limitations; the sample was not representative of the United States population.
+[Mayer, Mutchler and Mitchell, PNAS (2016), methods and results](https://pmc.ncbi.nlm.nih.gov/articles/PMC4878528/) used Android records volunteered by 823 participants covering 251,788 calls and 1,234,231 texts. Sensitive inferences were possible. Recruitment, demographics, auxiliary information and the population of contacts matter. The study cannot establish the frequency of such inferences for Canadian providers.
 
-**Status:** published methods and relevant findings reviewed; underlying participant data not acquired or independently analysed. Use this as evidence of possible sensitivity and a source of expert questions. It does not establish the prevalence, accuracy or scope of those inferences in a Canadian statutory dataset.
+[De Montjoye et al., *Scientific Reports* (2013), abstract, results and Fig. 1](https://www.nature.com/articles/srep01376) studied 15 months of traces from 1.5 million people. At the study’s hourly and antenna-level resolution, four randomly sampled space-time points uniquely distinguished 95% of trajectories. Uniqueness within the sample does not supply a name. First establish that the actual scheme retains comparable events, timestamps and precision. Both articles were consulted in full-text form for these points. Neither dataset was acquired or replicated.
 
-### Mobility uniqueness: de Montjoye and colleagues (2013)
+### Why the Crown may need more
 
-[Unique in the Crowd: The privacy bounds of human mobility](https://www.nature.com/articles/srep01376), *Scientific Reports* 3:1376, examined fifteen months of records concerning 1.5 million individuals. At the study's hourly and antenna-level resolution, four space-time points randomly sampled in the study uniquely distinguished 95% of trajectories. The [authors' abstract and figure descriptions reproduced by PubMed](https://pubmed.ncbi.nlm.nih.gov/23524645/) explain the matching experiment and the effect of coarsening resolution.
+[NSICOP, *Special Report on Lawful Access* (2025)](https://nsicop-cpsnr.ca/reports/rp-2025-09-15-sr/250915_NSICOP_Lawful_access_report.pdf), paras 66–67, 169–72, 176, findings F1, F2, F5–F6 and recommendation R3, reports effort and delay identifying or eliminating targets, deletion before preservation, high volumes of irrelevant material and genuine technical obstacles. The committee accepted substantial difficulties despite gaps in systematic tracking. It recommended subscriber authorities and consideration of retention legislation. It also cautioned that metadata may not replace content. These are public institutional findings and agency accounts. No access to the underlying classified files is claimed. Check ordinary police cases separately from the national-security examples.
 
-**Status:** abstract and figure descriptions verified; underlying records not acquired and results not replicated. Uniquely selecting a trajectory is not the same as independently obtaining its user's name. The percentage is not a Canadian estimate. An expert must explain differences in logging, density, auxiliary information, resolution and observation period before applying the result here.
+**Published article.** [Maennig and Wilhelm, *Crime prevention effects of data retention policies*, 14 February 2026](https://doi.org/10.1093/jleo/ewag009). The [publisher-deposited abstract](https://api.crossref.org/works/10.1093/jleo/ewag009) reports delayed reductions in aggregate crime, likely driven by property crime and fraud, without a corresponding violent-crime effect. The final journal PDF was inaccessible. The reported lag of at least a year concerns time **after policy adoption**. It does not identify how many months a record must be held.
 
-### Adverse operational evidence: NSICOP (2025)
+**Earlier study version.** The [authors’ HCED 74 paper, October 2023](https://www.hced.uni-hamburg.de/WorkingPapers/HCED-074.pdf), §§ 2.2–4.2, Table 4, Figs. 1–2 and conclusion, was available in full. It uses an unbalanced 2000–19 panel of 147 regions in 12 European countries, staggered adoption and a cancellation comparison. It reports a reduction of 8.3% after two years and 9.7% after three (printed p. 14). Attribute these numbers **only to that version**. It flags a pre-trend problem for violent crime in the cancellation analysis (p. 17) and limited cybercrime coverage (pp. 20–21).
 
-The [Special Report on Lawful Access](https://nsicop-cpsnr.ca/reports/rp-2025-09-15-sr/250915_NSICOP_Lawful_access_report.pdf) reports agencies' concerns about obtaining subscriber information at paragraph 66 and about deletion before preservation at paragraph 67. Paragraph 176 and findings F5–F6 address the committee's assessment of subscriber-access impediments and unavailable metadata. Recommendation R3 calls for subscriber-information authorities and consideration of retention legislation. Paragraph 181 concerns the intelligence-and-evidence dilemma; it is not the retention pinpoint.
-
-**Status:** relevant public passages reviewed; underlying classified material and agency records not obtained. The report is material evidence against a claim that there are no operational problems. It does not determine the constitutionality or field-specific necessity of the eventual C-22 scheme. Paragraph 171 and finding F1 also acknowledge shortcomings in systematic tracking while accepting that significant challenges exist.
-
-### Potentially adverse empirical evidence: Maennig and Wilhelm (2026)
-
-[Crime prevention effects of data retention policies](https://academic.oup.com/jleo/advance-article-abstract/doi/10.1093/jleo/ewag009/8484055), *Journal of Law, Economics, and Organization*, DOI 10.1093/jleo/ewag009, was published on 14 February 2026. The abstract reports delayed reductions in aggregate crime following retention obligations, with effects appearing after at least one year and associated with property crime and fraud rather than violent crime.
-
-**Status:** publisher abstract verified; full published methods, estimates and replication materials not reviewed. Counsel should obtain the article for expert appraisal. Questions include policy comparability, measurement, causal assumptions, alternative explanations and whether the analysis separates retention from accompanying reforms. The abstract neither proves Canadian necessity nor permits a claim that retention lacks empirical support.
+**Expert instructions.** Compare the final sample, methods and estimates to the working paper before relying on any number. Inspect policy bundles, reporting changes, other policing reforms, pre-trends and whether a few countries drive results. Figures 1–2 describe regional clustering. Test sensitivity to dependence within countries where policy changed nationally and to inference with few countries. Separate deterrence, reporting and case clearance. A genuine aggregate policy effect could be important even where few individual requests succeed. It cannot alone select Canadian fields or justify the longest interval.
 
 ## 3. Investigation-gap classification
 
@@ -49,7 +37,7 @@ Code actual requests before drawing conclusions about which power addresses a fa
 
 | Observed problem | Evidence required | Relevant comparison |
 | --- | --- | --- |
-| Relevant data deleted before discovery | Creation, deletion and discovery dates; provider confirmation | Historical retention may add capability; later preservation cannot recover the record |
+| Relevant data deleted before discovery | Creation, deletion and discovery dates, provider confirmation | Historical retention may help. Later preservation cannot recover the record. |
 | Data survives discovery but disappears before service | Request chronology and deletion policy | Faster preservation, staffing or service arrangements |
 | Provider cannot be identified | Identifier history, attempted routing and responses | Narrow confirmation with feasible prior authorization |
 | Legal threshold not met | Application, refusal reasons and contemporaneous information | Standard, permissible fields and investigation-specific alternatives |
@@ -65,22 +53,22 @@ Create one observation per request and data category, linked to a pseudonymous i
 
 | Field group | Required entries |
 | --- | --- |
-| Provenance | Record ID; custodian; source document; version; acquisition date; authentication witness |
-| Investigation | Pseudonymous case ID; jurisdiction; offence or statutory threat basis; investigative stage |
-| Timeline | Event, discovery, report, provider identification, application, authorization, service and response timestamps; timezone |
-| Legal instrument | Authority invoked; threshold; fields requested; duration; conditions; review or refusal reasons |
-| Data meaning | Exact field name; schema; source system; meaning; granularity; timestamps; identifier reassignment rules |
-| Ordinary practice | Business purpose; creation trigger; normal retention; deletion process; exceptions and backups |
-| Additional obligation | Extra fields generated; additional retention; population affected; extraction changes; commencement |
-| Response | Fields supplied; unavailable fields; documented explanation; response time; processing effort |
-| Use and outcome | Lead, elimination, corroboration or evidence; later outcome; alternative sources; confidence in causal contribution |
-| Privacy and security | Subjects represented; sensitive associations; access permissions; logging; onward disclosure; deletion controls |
+| Provenance | Record ID, custodian, source document, version, acquisition date, authentication witness |
+| Investigation | Pseudonymous case ID, jurisdiction, offence or statutory threat basis, investigative stage |
+| Timeline | Event, discovery, report, provider identification, application, authorization, service and response timestamps, timezone |
+| Legal instrument | Authority invoked, threshold, fields requested, duration, conditions, review or refusal reasons |
+| Data meaning | Exact field name, schema, source system, meaning, granularity, timestamps, identifier reassignment rules |
+| Ordinary practice | Business purpose, creation trigger, normal retention, deletion process, exceptions and backups |
+| Additional obligation | Extra fields generated, additional retention, population affected, extraction changes, commencement |
+| Response | Fields supplied, unavailable fields, documented explanation, response time, processing effort |
+| Use and outcome | Lead, elimination, corroboration or evidence, later outcome, alternative sources, confidence in causal contribution |
+| Privacy and security | Subjects represented, sensitive associations, access permissions, logging, onward disclosure, deletion controls |
 
 For capability evidence, add architecture version, provider-held keys, pre-existing plaintext access, implementation time, affected users, consultation materials and independent technical findings. Do not conflate inability to comply with unwillingness, cost, foreign-law constraints or incomplete requests.
 
 ## 5. Collection and authentication protocol
 
-Counsel should determine the appropriate route for each item: client disclosure, consenting provider evidence, public records, a properly scoped information request or court-supervised production. Request complete records of successes and failures within a defined period. Preserve the selection rule so an expert can assess representativeness.
+Counsel should determine the appropriate route for each item, including client disclosure, consenting provider evidence, public records, a properly scoped information request or court-supervised production. Request complete records of successes and failures within a defined period. Preserve the selection rule so an expert can assess representativeness.
 
 Maintain an exhibit register with acquisition date, source, document version, file hash and any redaction history. Retain originals separately from working copies. Record whether a proposition comes from an operational log, a witness's recollection, an institutional assessment or an expert inference. Resolve contradictory dates and preserve contradictory accounts.
 
@@ -109,10 +97,24 @@ The public repository should contain analysis and appropriately cleared exhibits
 - Are proposed narrower measures operationally comparable? Identify implementation dependencies, lost functionality and uncertainty rather than assume equivalence.
 - How transferable are the published studies? Examine population, technology, causal design and whether their outcomes answer this litigation's questions.
 
-## 7. Analysis and counsel deliverables
+## 7. Comparisons to run before drafting findings
 
-Compare supported duration options field by field, using observed records rather than invented cases. Report the number of investigations for which a longer period supplies additional relevant information, the nature of its contribution, and the additional number of people and records retained. Keep descriptive counts separate from estimates of causal effects.
+Predefine the study period, provider and offence strata, exclusion reasons and outcome rules. Seek every eligible investigation in a defined sampling frame, including cases with no application, negative responses, refusals and abandoned files. Never mix pre-commencement experiences with actual uses of the new powers. Before operation, label simulations and comparisons with older processes as such.
 
-Evaluate combinations of narrower measures: timely preservation, existing commercial records, confined prospective powers, shorter periods, fewer fields and provider-side filtering. Identify which are existing authorities and which would require legislation. Explicitly preserve the gap involving deletion before an investigation could begin.
+| Power | Paired comparison and unit | Results to report and adverse test |
+| --- | --- | --- |
+| Confirmation | Per investigation and carrier, reconstruct routing, repeat queries, alternatives, secrecy and time from first available grounds to response. Compare a bounded judicial process under realistic staffing. | Time distribution including urgent tail, false associations, relationships learned, unnecessary carriers contacted, provider reviews, dropped leads. A genuine delay costing critical evidence favours the Crown. |
+| Subscriber match | Independent reviewers assess the same pre-request file without seeing the return. Classify likely eligibility under s. 487.014, a constrained first match and the challenged order. Separate s. 487.11(b) uses. | Report disagreement and uncertainty. Count validated identifications, innocent eliminations, failures, wrong matches, sensitive links and extra preliminary searches. Review urgency, alternate access time and subsequent oversight. |
+| Retention | Per field and service, compare business expiry with realistic preservation and multiple shorter windows up to the instrument’s limit. Model the start of the retention clock explicitly. | Count cases gaining a usable record, demonstrated contribution, extra people exposed and additional record-days. Test for irreplaceable delayed reports and for records that predate every proposed window. |
+| Capability | Per authorized request, compare existing functionality, limited provider export and mandated change on representative workloads with synthetic test material. | Compare successful lawful completions, time, errors, overproduction, spillover to non-targets, audit coverage and rollback. Test the possibility that the mandate **reduces** disclosure. |
 
-The evidence package should include authenticated exhibits, a reproducible chronology, field-specific baselines, adverse evidence, expert methodology, and a safeguard-to-effect table. These materials remain uncollected. The verified publications can frame requests and expert instructions; conclusions about Canadian necessity, operational equivalence and proportionality require the resulting record.
+**Retention calculation.** Let E be ordinary expiry, P the earliest feasible lawful preservation time and R the expiry under a candidate rule, all for the same record. If E ≤ P < R, the candidate may close a historical gap. Confirm clock precision, actual generation, ability to identify the provider, eligibility, retrieval and usefulness. If P < E, first test delay after eligibility. If R ≤ P, that candidate does not cure the loss. Unknown times remain unknown. Never impute success to unavailable data. Compare incremental record-days using the positive part of R minus E, measured in days, without counting the same record again for each investigation.
+
+**Sensitivity and privacy.** Stratify by provider size, service, severity, reporting delay and jurisdiction. Distinguish late discovery from slow processing. Report numerators, denominators, missingness, ranges under plausible missing-data assumptions and small-cell suppression. Measure non-requested populations from provider-level aggregates. Deduplicate people only where lawful and technically justified. Avoid treating devices as people. Keep a separate qualitative review of rare, severe harms and benefits.
+
+## 8. Evidence package for counsel
+
+1. Authenticate the full chapter and instruments. Include class designations, dates, exemption files, the Minister’s reasons, provider submissions, advisory material, Commissioner decision, inspection records and disclosure decisions where lawfully available. Explain each gap, including lawful redactions.
+2. Build a chronology from the actual demand, sworn information, judicial conditions, review notices, response, later orders and use or destruction. Preserve exculpatory material. Ask for protected handling where a record cannot safely be made public.
+3. Provide a table for each safeguard showing what it prevented, what it missed and how the comparison was measured. Pair a provider witness with an investigator and an independent reviewer. Preserve disagreements.
+4. For each proposed factum paragraph, supply the exhibit, pinpoint, inference, strongest contrary observation and any unresolved alternative explanation. Withdraw claims of incremental harm where the baseline is indistinguishable. Revisit any narrower design that demonstrably loses critical functionality.
