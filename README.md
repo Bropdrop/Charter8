@@ -14,10 +14,11 @@ The substantive research is preserved on [`research/c22-charter-review-2026-12-1
 | --- | --- |
 | [00-legislative-status.md](https://github.com/Bropdrop/Charter8/blob/research/c22-charter-review-2026-12-17/docs/00-legislative-status.md) | Enactment and commencement sources; provisional provision map; safeguards and final-text limitations |
 | [01-privacy-interest.md](https://github.com/Bropdrop/Charter8/blob/research/c22-charter-review-2026-12-17/docs/01-privacy-interest.md) | Reasonable expectation of privacy, third-party custody, identifiers, and the proposed retention-as-seizure argument |
+| [01a-section8-reasonableness.md](https://github.com/Bropdrop/Charter8/blob/research/c22-charter-review-2026-12-17/docs/01a-section8-reasonableness.md) | Separate arguments about each power's constitutional reasonableness, authorization, and accountability |
 | [02-minimal-impairment.md](https://github.com/Bropdrop/Charter8/blob/research/c22-charter-review-2026-12-17/docs/02-minimal-impairment.md) | Section 1 framework, available comparators, narrower legislative options, and final proportionality |
 | [03-evidence-plan.md](https://github.com/Bropdrop/Charter8/blob/research/c22-charter-review-2026-12-17/docs/03-evidence-plan.md) | Published evidence, adverse material, operational data requirements, and witness questions |
 | [04-procedure-and-remedies.md](https://github.com/Bropdrop/Charter8/blob/research/c22-charter-review-2026-12-17/docs/04-procedure-and-remedies.md) | Standing, forum, Nova Scotia notice requirements, exclusion, and constitutional remedies |
-| [Charter8_Counsel_Working_Draft_2026-12-17.docx](https://github.com/Bropdrop/Charter8/blob/research/c22-charter-review-2026-12-17/exports/Charter8_Counsel_Working_Draft_2026-12-17.docx) | Editable compilation of the five research modules |
+| [Charter8_Counsel_Working_Draft_2026-12-17.docx](https://github.com/Bropdrop/Charter8/blob/research/c22-charter-review-2026-12-17/exports/Charter8_Counsel_Working_Draft_2026-12-17.docx) | Editable compilation of the six research modules |
 
 ## Verified status and limits
 
