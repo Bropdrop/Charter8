@@ -1,14 +1,18 @@
 # Charter8
 
-## Working constitutional research on the Lawful Access Act, 2026
+## An AI-generated constitutional challenge, open to public review
 
-This repository develops a Canadian Charter section 8 challenge and an alternative section 1 analysis for counsel to settle. It addresses subscriber-information production, confirmation of service, compelled metadata retention, and technical capability obligations separately.
+Charter8 develops a Canadian Charter section 8 challenge and an alternative section 1 analysis concerning the *Lawful Access Act, 2026*. It is an **AI-generated working argument**, shared for voluntary scrutiny by legal counsel, researchers, technologists, and citizens. Readers are invited to check its sources, strengthen its reasoning, identify errors, and present counterarguments.
+
+The purpose is to make a substantial constitutional argument available for public examination. The research addresses subscriber-information production, confirmation of service, compelled metadata retention, and technical capability obligations separately. Counsel may adapt supported arguments after settling the legislation and the relevant record.
 
 **Research date: 17 December 2026.** This is legal information and a working research file. It is not a retainer, filed pleading, notice of constitutional question, or prediction of the result. No actual claimant, search record, or operative retention instrument has been supplied.
 
 ## Current working material
 
-The substantive research is preserved on [`research/c22-charter-review-2026-12-17`](https://github.com/Bropdrop/Charter8/tree/research/c22-charter-review-2026-12-17) for review. It has not been merged into `main`. See the repository's [pull requests](https://github.com/Bropdrop/Charter8/pulls) for the draft review.
+Start with [PUBLIC_REVIEW.md](https://github.com/Bropdrop/Charter8/blob/research/c22-charter-review-2026-12-17/PUBLIC_REVIEW.md) for the public invitation and review questions. The [Astra 6.3 review brief](https://github.com/Bropdrop/Charter8/blob/research/c22-charter-review-2026-12-17/ASTRA_REVIEW.md) sets out the next independent AI review; that review is planned and has not been represented as completed.
+
+The substantive research is preserved on [`research/c22-charter-review-2026-12-17`](https://github.com/Bropdrop/Charter8/tree/research/c22-charter-review-2026-12-17) and in [draft PR #1](https://github.com/Bropdrop/Charter8/pull/1). It has not been merged into `main`.
 
 | File | Purpose |
 | --- | --- |
